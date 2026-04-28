@@ -241,7 +241,7 @@ function renderAll(data) {
 
   const otc = data.onTheClock;
   document.getElementById('s-picks').textContent = all.length;
-  document.getElementById('s-round').textContent = otc?.round?.number || latest?.round || '—';
+  document.getElementById('s-round').textContent = otc?.round?.number || '—';
   document.getElementById('s-status').textContent =
     otc ? '🟢 In Progress' : all.length ? '✅ Complete' : '⏳ Upcoming';
 
